@@ -15,9 +15,13 @@ If SUSY is real, it sits on top of this: a higher symmetry that pairs fermions a
 The ZEM program, therefore, is not to replace physics with mysticism, but to map the same mathematical structure across scales:
 
 Micro: commutator, superposition, entanglement 
+
 Meso: tunneling, chemistry, DNA mutation, photosynthesis 
+
 Macro: galaxies, dark matter, cosmic diversity 
+
 Mind: possibility, selection, integration, consciousness 
+
 Meta: mathematics as resonance between mind and cosmos 
 
 --------
