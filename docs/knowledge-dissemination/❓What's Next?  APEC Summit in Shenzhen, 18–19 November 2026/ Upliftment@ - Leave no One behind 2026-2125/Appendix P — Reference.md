@@ -1,5 +1,5 @@
 .
-Appendix P - Reference.md 
+Appendix P — Reference.md 
 
 12 Dec 2026 
 Fw 🕯️ AI Mode 📳 Symbiosis ZEM Consciousness Chat 
