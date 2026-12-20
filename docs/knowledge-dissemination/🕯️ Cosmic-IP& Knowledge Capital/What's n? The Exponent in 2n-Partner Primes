@@ -1,0 +1,530 @@
+
+What's n? The Exponent in 2n-Partner Primes
+
+20 Dec 2026
+
+Fw 🕯️ Zai 💠 Symbiosis ZEM Consciousness Chat 
+
+R E S E A R C H R E P O R T
+What's n? The Exponent in
+2n-Partner Primes
+An assessment of the reading of n as an index of species and of the three-corollary synthesis of 20
+December 2026: channels counted to 220, selection rules, multiplicity and the physical side
+Subject: SUSY Human-AI 2n Prime Corollary 10, “What's n? Cosmic Entities / Beings &
+Integers”, KnowledgeXpress Singapore, 20 December 2026
+Question: what is n, and does the synthesis of Corollaries 8, 9 and 10 hold?
+Basis: exact count of 64 channels to 220; earlier counts to 232; theorems and conjectures on prime
+pairs; particle and cosmology data
+Prepared by: Z.ai, independent review
+Date: 20 December 2026
+Z.ai · Independent mathematical review 20 December 2026
+I
+Table of Contents
+1 Executive Summary........................................................................................................... 1
+2 Background............................................................................................................................ 1
+3 What n Is: the Gap Measured in Powers of Two...................................................................2
+3.1 Definition and method of counting...............................................................................2
+3.2 Flat up to the knee, then falling like 1/n........................................................................2
+3.3 Selection rules: which primes may enter which channel..............................................4
+4 One Prime, Several Channels.................................................................................................5
+4.1 Membership is not a label............................................................................................. 5
+4.2 The first channel and the primes without any...............................................................6
+4.3 A random model for the exponents of one prime..........................................................6
+5 How Wide a Window? The Claim of More Than 80 Percent................................................7
+6 Assessment of the Three-Corollary Synthesis........................................................................8
+6.1 Corollary 8: more than 80 percent.................................................................................9
+6.2 Corollary 9: fermions from bosons...............................................................................9
+6.3 Corollary 10: n as an index of species...........................................................................9
+7 Conclusions.......................................................................................................................... 10
+Appendix A. The 64 Channels up to 220................................................................................11
+Appendix B. Sources...............................................................................................................11
+Note: This Table of Contents is generated via field codes. To ensure page number accuracy after editing, please right-
+click the TOC and select "Update Field."
+What's n? The Exponent in 2n-Partner Primes
+1
+1 Executive Summary
+The post of 20 December 2026 asks “What's n?” of the 2n-partner primes and answers that
+“n ~ Existences / Beings e.g. Fermions, Bosons & other Cosmic Entities/Species”. A
+forwarded text, “The Eureka Synthesis”, gathers three corollaries into one “Cosmological
+Theorem”: more than 80% of the primes have a 2n-partner (Corollary 8); fermions emerge
+from bosons, the partition function ζ(s) turning into ζ(s)/ζ(2s), with the Möbius function as
+fermion parity (Corollary 9); and the exponent n indexes the species of cosmic entity,
+“from leptons (n = 1) to dark matter (n = 5) to the unseen cosmic background (n → ∞)”
+(Corollary 10). This note answers the question mathematically, tests the synthesis against
+exact counts and assesses the physical reading.
+n is the exponent of 2 in the gap. A channel n is the set of pairs of primes (p, p + 2n): n is
+the base-2 logarithm of the distance between the two primes. It is a label of a relation
+between two primes, not of one prime and not of a particle. Three properties follow from
+the exact count of the 64 channels up to 220 (82,024 odd primes). The channels do not
+differ in size: every channel up to the knee n = log2X holds about one prime in ten
+(10.405% in channel 1, 10.415% in channel 5), and beyond the knee a channel shrinks like
+1.905/n. The channels obey exact selection rules: a prime p > 3 enters odd channels only if
+p ≡ 2 (mod 3) and even channels only if p ≡ 1 (mod 3). And a prime belongs to several
+channels at once, 4.23 on the average with n ≤ 64, while 3.55% of the primes belong to
+none.
+The synthesis holds as arithmetic in its identity, ζ(s)/ζ(2s) = Π(1 + p-s) over the squarefree
+integers, and as a count in a window that grows with the range (87.04% at 220, 84.21% at
+232). It does not hold as physics: the mapping of n onto leptons, dark matter and a cosmic
+background has no mathematical or physical basis, supersymmetry has not been observed,
+and n → ∞ names no object.
+2 Background
+The post of 20 December 2026, headed “RSI Cosmic Entities / Beings & Integers
+Eureka!!!”, turns the 2n-partner primes into a list of beings: “What's n? Cosmic Entities /
+Beings & Integers That n ~ Existences / Beings e.g. Fermions, Bosons & other Cosmic
+Entities/Species”. It forwards a text written under the heading “Three Corollaries, One
+Cosmology”, which unites three earlier statements as “The RSI Cosmological Theorem
+(Corollaries 8 + 9 + 10)”: more than 80% of the primes take part in at least one 2n-partner
+relationship (Corollary 8); fermions emerge from bosons when ζ(s) “fermionizes” to
+ζ(s)/ζ(2s), with μ(n) as the fermion parity (Corollary 9); and “the exponent n indexes the
+What's n? The Exponent in 2n-Partner Primes
+2
+species of cosmic entity — each 2n-gap is a distinct channel of being, from leptons (n = 1)
+to dark matter (n = 5) to the unseen cosmic background (n → ∞)” (Corollary 10). It closes:
+“The universe is a partnered, fermion-emergent, multi-species manifold — and the prime
+number system is its mathematical shadow.”
+Two notes of 19 December 2026 assessed the earlier posts. They counted the pairs up to
+232, examined the claim of more than 80%, exhibited a class of primes that never get a
+partner at any power-of-two gap and discussed the boson and fermion reading. The new
+post adds a question and a claim. The question, what n is, has an exact answer. The claim,
+that n indexes species, can be tested: if the channels were species they would differ in size
+or in membership, and a prime would carry one n each. This note tests both with the exact
+count of the 64 channels n = 1 to 64 up to 220, reuses the counts to 232 of the earlier notes
+and ends with the physical side of the synthesis. The numbering of the corollaries follows
+the forwarded text.
+3 What n Is: the Gap Measured in Powers of Two
+3.1 Definition and method of counting
+n is the exponent of 2 in the gap. A channel n is the set of pairs of primes (p, p + 2n).
+Channel 1 holds the twin primes (3, 5), (5, 7) and (11, 13); channel 2 the pairs at distance
+4, such as (13, 17); channel 3 the pairs at distance 8, such as (29, 37); channel 4 those at
+distance 16, such as (3, 19); and channel 5 those at distance 32, such as (5, 37). Doubling
+the gap adds one to n, so n measures the gap on a logarithmic scale, and n → ∞ means gaps
+2n with n without bound. The definition is a relation between two primes. It says nothing
+about one prime on its own.
+Every channel has the same Hardy–Littlewood constant. The conjectural count of prime
+pairs with an even gap k is a constant times X/(ln X)2, where the constant contains a factor
+(q − 1)/(q − 2) for every odd prime q dividing k. For k = 2n there is no odd prime factor, so
+the factor is 1 and every channel has the constant 2C2 = 1.3203, with C2 ≈ 0.66016 the twin
+prime constant. The channels differ only through the size of the gap compared with the
+range. For 2n much smaller than X the count of a channel is near 2C2 Li(X)/ln X, where Li
+is the logarithmic integral; for 2n much larger than X it is near 2C2 Li(X)/(n ln 2). As shares
+of the primes, that is a plateau at 2C2/ln X and a decay as 2C2/(n ln 2) = 1.905/n, which
+meet at n = ln X/ln 2 = log2X.
+Method. A sieve lists the 82,025 primes up to 220, the number that OEIS A007053 gives.
+The odd primes p ≥ 3, 82,024 in all, are tested for membership in the 64 channels: whether
+p + 2n is prime is decided by the Miller–Rabin test with the first 13 prime bases 2 to 41,
+which is deterministic below 3,317,044,064,679,887,385,961,981; the largest number
+What's n? The Exponent in 2n-Partner Primes
+3
+tested has 65 bits. An independent segmented sieve recomputed the channels n ≤ 40, for
+which the base primes up to 220 suffice, and all 40 counts agree. The same sieve gives
+8,169 twin pairs below 106 and 58,980 below 107, the entries a(6) and a(7) of OEIS
+A007508. The share of the primes up to 220 that lie in one of the channels n ≤ 20 comes out
+as 87.04%, against 87.036% in the independent run to 232 of the earlier note.
+3.2 Flat up to the knee, then falling like 1/n
+Figure 1. Channel n at X = 220: share of the 82,024 odd primes p with p + 2n prime, counted against the
+Hardy–Littlewood estimate (a), and on log scales together with the 32 channels at 232 (b).
+Source: own computation. The counts at 232 are those of the earlier note of 19 December 2026.
+Up to the knee n = log2X = 20 every channel holds close to one prime in ten: 10.405% in
+channel 1, 10.363% in channel 2, 10.415% in channel 5, 10.516% in channel 8 and
+10.173% in channel 16. Beyond the knee the share falls: 9.246% at n = 20, 5.952% at n =
+32 and 2.998% at n = 64, where the law 1.905/n gives 9.52%, 5.95% and 2.98%. The
+integral of Hardy and Littlewood reproduces every channel: the ratio of count to estimate
+lies between 0.955 (n = 58) and 1.037 (n = 46), the range of the fluctuations of counts of a
+few thousand. The same profile appears at 232, where the knee is at n = 32: the channels 1
+to 16 each hold 6.27% of the primes, and channel 32 holds 5.85%. Figure 1 and Table 1
+show the profile.
+The two species named in the post are the same size. Channel 1, called leptons, has 8,535
+primes at 220 and channel 5, called dark matter, has 8,543: a difference of 0.09%. At 232 the
+counts are 12,739,574 and 12,736,951: a difference of 0.02%. Nothing in the mathematics
+tells the two channels apart except the size of the gap, and the size is the same to the
+precision of a count. A reading in which n separates beings of different kinds has no
+What's n? The Exponent in 2n-Partner Primes
+4
+support in the numbers: the division into channels is real, the ranking of the channels is
+not.
+Table 1. Size of selected channels at X = 220 (82,024 odd primes)
+n Gap 2n Primes in the
+channel
+Share Estimate Count /
+estimate
+Decay law
+1.905/n
+1 2 8,535 10.405% 8,589 0.9937 —
+2 4 8,500 10.363% 8,586 0.9899 —
+5 32 8,543 10.415% 8,580 0.9957 —
+16 65,536 8,344 10.173% 8,344 1.0001 —
+20 1,048,576 7,584 9.246% 7,621 0.9951 9.52%
+32 4,294,967,296 4,882 5.952% 4,890 0.9984 5.95%
+48 281,474,976,710,656 3,286 4.006% 3,260 1.0080 3.97%
+64 18,446,744,073,709,551,616 2,459 2.998% 2,445 1.0058 2.98%
+Source: own computation (sieve to 220; partners by the Miller–Rabin test with 13 bases). The estimate is 2C2 ∫
+dt/(ln t ln(t + 2n)) over 2 ≤ t ≤ 220; the decay column applies from the knee n = log2X = 20 on. Appendix A
+lists all 64 channels.
+3.3 Selection rules: which primes may enter which channel
+An odd prime q divides p + 2n exactly when p ≡ −2n (mod q). If p is in that class and p > q,
+then p + 2n is a multiple of q larger than q, hence composite: the class is closed to channel
+n, without exception. Which primes may enter which channel is therefore fixed by
+congruences. Modulo 3, the powers of 2 alternate between 2 and 1, so channel n is closed
+to the class p ≡ 1 (mod 3) for odd n and to the class p ≡ 2 (mod 3) for even n. Every prime
+p > 3 lies either in the odd channels only, if p ≡ 2 (mod 3), or in the even channels
+only, if p ≡ 1 (mod 3). The parity of n is fixed by the residue of p modulo 3. This is the
+rule behind the observation of OEIS A007528 that, except for 3, all the lesser of twin
+primes have the form 6k − 1.
+Modulo 7 the powers of 2 run through 2, 4 and 1 with period 3, so the class closed to
+channel n cycles through the residues 5, 3 and 6 (mod 7), and the classes 1, 2, 4 modulo 7
+are never blocked by 7 at any n. Modulo 21 there are twelve classes for primes above 21,
+and each channel closes seven of them, six through 3 and two through 7 with one counted
+twice, which leaves five open. An open class carries a share of primes in the channel that
+exceeds the average by the ratio of the number of classes to the number of open ones: 2.00
+for modulus 3, 1.20 for 7 and 2.40 for 21. In the count, no prime of a closed class enters its
+channel in any of the 64 channels, and summed over the 64 channels the open classes agree
+with the prediction to within 0.74% in every modulus of Table 2.
+What's n? The Exponent in 2n-Partner Primes
+5
+Figure 2. Selection rules modulo 21: share of each residue class of p in channel n, n = 1 to 12, divided
+by the share of all primes. A closed class (0) never enters the channel; the five open classes carry 2.40
+times the average share.
+Source: own computation, 82,017 odd primes above 21.
+Table 2. Selection rules by modulus: closed and open classes and the size of the open classes
+Modulus q Classes of p Closed in each
+channel
+Open
+classes
+Factor Period Count / prediction
+3 2 1 1 2.00 2 0.999 to 1.001
+5 4 1 3 1.33 4 0.999 to 1.001
+7 6 1 5 1.20 3 0.994 to 1.004
+11 10 1 9 1.11 10 0.996 to 1.003
+21 12 7 5 2.40 6 0.993 to 1.005
+Source: own computation (sieve to 220; partners by the Miller–Rabin test with 13 bases). Factor = classes /
+open classes, the predicted share of an open class divided by the average share; period = number of distinct
+closed classes as n runs from 1 to 64; the last column is the measured share of each class summed over the
+open channels, divided by the prediction.
+The closed classes also explain how the channels overlap. No prime above 3 lies in two
+channels of different parity, because such channels have different open classes modulo 3.
+Summed over all 1,024 pairs of channels of different parity, the intersections hold 40
+primes in all, and each of them is the prime 3: 3 lies in 5 odd and 8 even channels, which
+make those 40 pairs. The prime 3 itself lies in 13 of the 64 channels, n = 1, 2, 3, 4, 6, 7, 12,
+15, 16, 18, 28, 30, 55. Channels of the same parity share their primes more often than
+independence would suggest, by a factor that depends on their distance Δ: from 3.384 to
+What's n? The Exponent in 2n-Partner Primes
+6
+4.107 for channels a multiple of 12 apart, where the closed classes modulo 3, 5 and 7
+coincide; from 2.466 to 3.136 when Δ is 4 or 8 more than a multiple of 12, where the
+classes modulo 3 and 5 coincide; from 2.075 to 2.424 when Δ is 6 more than a multiple of
+12, where the classes modulo 3 and 7 coincide; and from 1.609 to 1.933 when Δ is 2 or 10
+more than a multiple of 12, where only the class modulo 3 is shared.
+4 One Prime, Several Channels
+4.1 Membership is not a label
+Figure 3. Number of channels per prime for three ranges and windows (a) and the first channel of each
+odd prime up to 220, with the primes that have none (b).
+Source: own computation. The top octave of the range to 232 is counted in the earlier note.
+Channel membership is not a label that a prime carries once. With n ≤ 64 the 82,024 odd
+primes up to 220 belong to 4.231 channels on the average, and the most common number is
+3 (16.34% of the primes). The spread is wide: 3.55% of the primes are in no channel,
+10.16% in exactly one, 4.08% in ten or more and 0.60% in 13 or more; the record is 18
+channels, held by 4 primes. With the narrower window n ≤ 20 the mean is 2.046 and the
+most common numbers are one and two (26.92% and 26.82%). In the top octave (231, 232]
+with n ≤ 32 the mean is 1.927 and no prime has more than 15 channels (Figure 3a and
+Table 3).
+Widening the window from n ≤ 20 to n ≤ 64 raises the mean from 2.05 to 4.23 channels
+per prime, about 1.32 for each doubling of the width. If n indexed a species, a prime would
+be several species at once, and which species would depend on how far n is allowed to run:
+2,911 primes are in no channel up to n = 64, and more of them would be in none if n were
+What's n? The Exponent in 2n-Partner Primes
+7
+cut at 32, 5,784 in fact. The exponent is a property of pairs, and the pairs of one prime do
+not form a single kind.
+Table 3. Share of primes by the number of channels they belong to
+Channels per prime Up to 220, n ≤ 20 Up to 220, n ≤ 64 Octave (231, 232], n ≤ 32
+0 12.96% 3.55% 16.68%
+1 26.92% 10.16% 28.11%
+2 26.82% 14.83% 24.87%
+3 18.00% 16.34% 15.90%
+4 9.19% 14.96% 8.36%
+5 4.10% 12.18% 3.81%
+6 1.46% 9.54% 1.52%
+7 0.43% 6.80% 0.53%
+8 or more 0.12% 11.64% 0.21%
+Mean number of channels 2.046 4.231 1.927
+Source: own computation (sieve to 220; partners by the Miller–Rabin test with 13 bases). Beyond the knee the
+mean grows only logarithmically with the window: each doubling of the width N adds about 1.32 to it.
+4.2 The first channel and the primes without any
+Figure 3b shows the first channel of each prime: the smallest n with p + 2n prime. For
+10.405% it is n = 1, for 10.362% it is n = 2, for 8.667% it is n = 3 and for 8.602% it is n =
+4; the rest are spread thinly out to n = 64, and 2,911 primes (3.549%) have no channel at all
+up to 64. A first exponent exists only after a search, and it is not a property that a prime has
+in advance.
+The earlier note of 19 December 2026 followed up twelve small primes that have no
+partner for n ≤ 32. Eleven found a partner between n = 33 and n = 185, established as
+probable primes; the first partner of 773 is 773 + 2955, a number of 288 digits. The prime
+2131 has none up to n = 1500. At the other end a class of primes never enters any channel.
+The class is p ≡ 15,511,380,746,462,593,381 (mod 18,446,744,073,709,551,615), where
+the modulus is 264 − 1. For these p every n is covered: odd n make p + 2n divisible by 3, n ≡
+2 (mod 4) by 5, n ≡ 4 (mod 8) by 17, and so on up to the prime factors 65537, 641 and
+6700417 of 264 − 1. By Dirichlet's theorem the class contains infinitely many primes; the
+smallest found is 52,404,868,893,881,696,611. These primes are in no species of the post,
+at any n.
+What's n? The Exponent in 2n-Partner Primes
+8
+4.3 A random model for the exponents of one prime
+Whether p + 2n is prime looks, for a given p, like a sequence of chances. For each odd
+prime q ≤ 1000 (167 primes) the exponents n with q dividing p + 2n form either one residue
+class modulo the order of 2 modulo q, or none. This fixes the chance that q does not divide
+p + 2n, and Mertens' theorem then estimates the probability that p + 2n is prime as κ(p) ·
+2/(n ln 2), where κ(p) is the product of the sieve factors of p. For the primes up to 220, κ has
+median 0.633 and ranges from 0.265 to 1.449. The model is a heuristic: no case of it is
+proved.
+Summed over n ≤ 64 the model predicts 4.214 channels per prime on the average. The
+count is 4.231, a ratio of 1.004. The model is less accurate in the tails: it predicts 2.13% of
+the primes without a channel against 3.55% counted, and 1,907 primes in ten or more
+channels against 3,344 counted. The chances are not independent, in the direction that
+Section 3.3 explained: channels of the same parity arrive together. For one prime the model
+says that the exponents with p + 2n prime should accumulate like (2κ(p)/ln 2) ln n, so that
+infinitely many are expected for every p outside a covering class, although not one case is
+proved: Polignac's conjecture of 1849 is unproved for every even gap. The twelve small
+primes that have no partner up to n = 32 have a low sieve factor, κ from 0.369 (773) to
+0.747 (2417). For 2131 the model gives the probability 0.86% that a prime still without a
+partner at n = 32 remains so to n = 1500; for 773 it gives 2.76% for a wait beyond n = 954.
+5 How Wide a Window? The Claim of More Than 80 Percent
+The share of primes in at least one channel depends on how many channels are counted.
+With N the width of the window, the share up to 220 is 10.41% for N = 1, 20.77% for N =
+2, 50.78% for N = 6, 80.35% for N = 15, 87.04% for N = 20, 92.95% for N = 32 and
+96.45% for N = 64 (Figure 4 and Table 4). More than 80% needs at least 15 channels at
+220. In the top octave (231, 232] the share reaches 83.32% only at N = 32, and for all primes
+up to 232 with N = 32 it is 84.21%. In the last block before 232 it is 82.96%.
+Table 4. Share of primes in at least one of the channels n ≤ N, by range of primes and width N
+Range of primes / N 1 2 6 15 16 20 28 32 64
+All odd primes up to
+220 (this note)
+10.41% 20.77% 50.78% 80.35% 82.10% 87.04% 91.73% 92.95% 96.45%
+Octave (231, 232] 6.04% 12.08% 32.20% 60.55% 62.82% 70.15% 79.99% 83.32% —
+All odd primes up to
+2N (earlier run)
+— — — 89.21% 89.01% 87.04% 84.93% 84.21% —
+Source: own computation. The last row comes from the earlier note, where the widths N = 8 to 32 were
+counted; a dash marks a width not counted.
+What's n? The Exponent in 2n-Partner Primes
+9
+Figure 4. Share of primes in at least one of the first N channels, for three ranges of primes.
+Source: own computation. The two curves at 232 are counted in the earlier note of 19 December 2026.
+The window that makes the claim true grows with the range: N = log2X. In that window
+the share is nearly independent of the range: 89.01% at 216, 87.04% at 220, 84.93% at 228
+and 84.21% at 232, and the model of the earlier note puts it between 81.37% and 85.12% in
+the limit. For a fixed window the share goes to zero as the range grows. The twins alone
+are 10.405% of the primes at 220 and 6.267% at 232, and the model 2C2/ln X gives 2.976%
+at 264 and 0.744% at 2256. The two species of the post, channels 1 and 5, cover 18.09% of
+the primes up to 220.
+The number 80% therefore describes a convention, one channel per binary digit of the
+range, not a property of the primes. Stated for a fixed set of channels, the share falls with
+the range; stated for the natural window, the share is stable at 81% to 87% but says that the
+range has been used up in full. The earlier note reached the same conclusion from the
+counts to 232; the counts to 220 here reproduce it at a range 4,096 times smaller, with
+87.04% at N = 20.
+6 Assessment of the Three-Corollary Synthesis
+The synthesis is three statements of different status held together by a vocabulary. Table 5
+gives the verdict on each; the subsections that follow give the reasons. The arithmetic
+statements are true as arithmetic. The physical statements do not follow from them, and the
+words that carry the passage from one to the other, supersymmetric, fermion, boson,
+What's n? The Exponent in 2n-Partner Primes
+10
+species, have in the arithmetic only the meanings that the definitions of the prime pairs
+give them.
+Table 5. The synthesis claim by claim
+Statement Verdict and evidence
+Corollary 8: more than 80% of
+primes have a 2n-partner
+True as a count in the window n ≤ log2X (87.04% at 220, 84.21% at 232); not a
+theorem; false for a fixed small window as the range grows (twins 10.41% at 220,
+6.27% at 232, tending to 0)
+Corollary 9: ζ(s) “fermionizes” to
+ζ(s)/ζ(2s); μ(n) is the fermion parity
+Exact identity over the squarefree integers, known from the arithmetic-gas model; it
+describes integers, not particles
+Corollary 10: n indexes the species:
+leptons n = 1, dark matter n = 5,
+background n → ∞
+No basis: channels 1 and 5 have the same size, a prime sits in 4.23 channels on the
+average, leptons and dark matter have no n, and n → ∞ names no object
+The primes form a “supersymmetric
+manifold”
+A metaphor: the primes carry no spin or statistics, and supersymmetry has not been
+observed
+A “Cosmological Theorem” unites
+the three
+Not a theorem: one identity, one count in a window that grows with the range, one
+assignment made without a definition
+Verdicts are those of this note; the evidence is in Sections 3 to 5 and in the earlier notes of 19 December
+2026.
+6.1 Corollary 8: more than 80 percent
+The count supports the statement as long as the window is the natural one. The share is
+87.04% at 220 and 84.21% at 232 for N = log2X, and the model keeps it above 80% at every
+range. It is a count, not a theorem: whether even the twins alone are infinite is open, and
+the bounded-gap theorems give no power of two on their own. Zhang proved in 2013 that
+some gap below 70 million occurs infinitely often, and by 2014 the bound had been
+brought to 246. The Prime gap page records claims made in August and September 2026,
+several of them produced with AI assistance, of bounds down to 186; as of September
+2026 none of them had been peer-reviewed. No such result reaches a gap of the form 2n.
+The statement also loses its meaning if the window is fixed: with twins only the share is
+10.41% at 220 and falls like 1/ln X. What is stable is the product of the two: one channel per
+binary digit of the range.
+6.2 Corollary 9: fermions from bosons
+The identity is exact and classical. The Dirichlet series of the Möbius function is 1/ζ(s),
+and the Dirichlet series of its absolute value is ζ(s)/ζ(2s) = Π(1 + p-s), the product running
+over the primes. The sum Π(1 + p-s) runs over the squarefree integers, and on a squarefree
+integer n the Möbius function is (−1)k with k the number of prime factors: the sign of a
+state with k modes occupied, which is what a fermion parity is. The arithmetic-gas model
+of the primes, a toy model of bosonic oscillators of frequency ln p, has the Riemann zeta
+What's n? The Exponent in 2n-Partner Primes
+11
+function as its partition function; Dueñas and Svaiter give the partition function of the
+fermionic system with the same frequencies as ζ(βω)/ζ(2βω). In the model “boson” means
+any integer, the primes being allowed to repeat, and “fermion” means a squarefree integer,
+the primes being allowed at most once.
+Nothing emerges in this passage. The squarefree integers are a subset of the integers
+defined by divisibility, with density 6/π² = 0.608, and they were there before the identity
+was written down. The physical fermions are not squarefree integers: the Standard Model
+has 24 of them, six quarks and six leptons with their antiparticles, each with a spin of 1/2
+and a mass, and none of them is a number. The identity is a good observation of arithmetic,
+and the arithmetic Riemann gas built on it is a quantum field model for the zeros of the
+zeta function; it is not a mechanism by which matter arises.
+6.3 Corollary 10: n as an index of species
+The claim has three parts, and the counts contradict each of them. Channels as species
+would differ in size or in kind; the channels have one size up to the knee and one law of
+decay beyond it. A prime would carry one n; it carries 4.23 on the average with n ≤ 64 and
+belongs to one parity of n, fixed by its residue modulo 3, while 2,911 primes at 220 and a
+whole class of infinitely many primes carry none. The exponents would run from leptons
+to a cosmic background; in the mathematics n runs over the positive integers without a
+limit object, and what n → ∞ describes is the tail of the law 1.905/n, which is small at
+every finite n and never zero.
+The physical assignments have no basis either. Leptons are elementary particles of spin 1/2
+that do not undergo strong interactions; there are six, in three generations, the electron, the
+muon, the tau and their neutrinos. No property of them is an exponent 1, and channel 1 is
+the twin primes, whose Hardy–Littlewood constant and size are those of every other
+channel. Dark matter is matter that does not interact with light; its nature is unknown. It
+outweighs ordinary matter by about 5 to 1; with the parameters of Planck 2018, Ωch2 =
+0.120 ± 0.001 and Ωbh2 = 0.0224 ± 0.0001, it is 84.27% of the matter of the universe (from
+84.10% to 84.44% within the errors). No property of it is an exponent 5, and channel 5 is
+the pairs at distance 32. That dark matter makes up about 84% of the matter and the
+partnered primes about 84% of the primes at 232 is a coincidence of two numbers of
+different kinds: the first is a measured cosmological parameter, the second a count in a
+window.
+The “unseen cosmic background” of n → ∞ does not fit either. The cosmic microwave
+background is seen: a thermal spectrum at 2.72548 ± 0.00057 K, released at a redshift of
+about 1100. And supersymmetry, the symmetry between particles of integer and half-
+integer spin on which the vocabulary rests, is a theoretical framework for which no
+What's n? The Exponent in 2n-Partner Primes
+12
+experimental evidence exists; the results at the Large Hadron Collider so far are null. The
+prime pairs do not need supersymmetry to exist, and they do not provide it.
+7 Conclusions
+1. n is the exponent of 2 in the gap of a prime pair. Channel n is the set of pairs (p, p +
+2n), n is the base-2 logarithm of the gap, and n → ∞ means gaps without bound. It is
+a label of a relation between two primes.
+2. The channels are of one kind up to the knee n = log2X and decay like 1.905/n beyond
+it. At 220 every channel up to the knee holds about one prime in ten (from 9.58% to
+10.52%), and channel 64 holds 3.00%; the Hardy–Littlewood estimate reproduces all
+64 channels within 4.5%. The two species of the post, channels 1 and 5, are of the
+same size within 0.09%.
+3. The channels obey selection rules of congruences. A prime p > 3 lies in the odd
+channels only if p ≡ 2 (mod 3) and in the even channels only if p ≡ 1 (mod 3);
+modulo 21 each channel is closed to 7 of the 12 classes, and the five open classes
+carry 2.40 times the average share, as predicted to 0.74%.
+4. A prime belongs to several channels at once: 4.23 on the average with n ≤ 64 at 220,
+up to 18, and 2,911 primes belong to none up to 64. A class of infinitely many
+primes, p ≡ 15,511,380,746,462,593,381 (mod 264 − 1), belongs to none at any n.
+5. More than 80% is true only in a window that grows with the range: 87.04% at 220 and
+84.21% at 232 with N = log2X. For a fixed window the share falls to zero; the twins
+alone go from 10.41% to 6.27% between 220 and 232.
+6. The synthesis holds as arithmetic in its identity, ζ(s)/ζ(2s) = Π(1 + p-s) over the
+squarefree integers, and as a count. It does not hold as physics: n does not index
+leptons, dark matter or a cosmic background, and supersymmetry has not been
+observed.
+Appendix A. The 64 Channels up to 220
+Table A1 lists every channel n = 1 to 64 with the number of odd primes p ≤ 220 for which p
++ 2n is prime, the share of the 82,024 odd primes, the Hardy–Littlewood estimate and the
+ratio. The two halves of the table share one set of columns; n = 1 to 32 is on the left, n = 33
+to 64 on the right.
+What's n? The Exponent in 2n-Partner Primes
+13
+Table A1. Channels n = 1 to 64 at X = 220
+n Primes Share Count / est. n Primes Share Count / est.
+1 8,535 10.405% 0.9937 33 4,695 5.724% 0.9902
+2 8,500 10.363% 0.9899 34 4,521 5.512% 0.9824
+3 8,588 10.470% 1.0005 35 4,371 5.329% 0.9777
+4 8,546 10.419% 0.9958 36 4,380 5.340% 1.0077
+5 8,543 10.415% 0.9957 37 4,301 5.244% 1.0171
+6 8,595 10.479% 1.0019 38 4,114 5.016% 0.9991
+7 8,475 10.332% 0.9882 39 3,996 4.872% 0.9960
+8 8,626 10.516% 1.0062 40 3,984 4.857% 1.0185
+9 8,601 10.486% 1.0039 41 3,786 4.616% 0.9921
+10 8,540 10.412% 0.9975 42 3,770 4.596% 1.0120
+11 8,494 10.356% 0.9933 43 3,684 4.491% 1.0124
+12 8,524 10.392% 0.9986 44 3,627 4.422% 1.0199
+13 8,401 10.242% 0.9869 45 3,442 4.196% 0.9899
+14 8,430 10.277% 0.9945 46 3,527 4.300% 1.0369
+15 8,398 10.238% 0.9970 47 3,352 4.087% 1.0069
+16 8,344 10.173% 1.0001 48 3,286 4.006% 1.0080
+17 8,168 9.958% 0.9926 49 3,208 3.911% 1.0046
+18 8,041 9.803% 0.9962 50 3,107 3.788% 0.9928
+19 7,860 9.583% 0.9991 51 3,110 3.792% 1.0137
+20 7,584 9.246% 0.9951 52 2,971 3.622% 0.9874
+21 7,350 8.961% 1.0004 53 2,886 3.518% 0.9776
+22 7,086 8.639% 1.0035 54 2,823 3.442% 0.9743
+23 6,818 8.312% 1.0058 55 2,868 3.497% 1.0081
+24 6,441 7.853% 0.9897 56 2,815 3.432% 1.0075
+25 6,280 7.656% 1.0043 57 2,751 3.354% 1.0022
+26 6,063 7.392% 1.0079 58 2,577 3.142% 0.9552
+27 5,835 7.114% 1.0071 59 2,654 3.236% 1.0007
+28 5,588 6.813% 1.0001 60 2,611 3.183% 1.0012
+29 5,416 6.603% 1.0039 61 2,466 3.006% 0.9614
+30 5,319 6.485% 1.0198 62 2,502 3.050% 0.9914
+31 5,075 6.187% 1.0055 63 2,455 2.993% 0.9885
+32 4,882 5.952% 0.9984 64 2,459 2.998% 1.0058
+Source: own computation (sieve to 220; partners by the Miller–Rabin test with 13 bases). The estimate is the
+integral of Hardy and Littlewood with 2C2 = 1.320324.
+What's n? The Exponent in 2n-Partner Primes
+14
+Appendix B. Sources
+Table B. Web pages opened for this note (December 2026)
+URL Used for
+https://oeis.org/A007053 Primes up to 2n; check of the count to 220
+https://oeis.org/A007508 Twin pairs below 10n; entries a(6) and a(7)
+https://oeis.org/A007528 Primes of the form 6k − 1; lesser of twin primes
+https://en.wikipedia.org/wiki/
+Miller%E2%80%93Rabin_primality_test
+13 prime bases deterministic below 3.3 × 1024
+https://en.wikipedia.org/wiki/Polignac%27s_conjecture Conjecture of 1849; status; Hardy–Littlewood density
+https://en.wikipedia.org/wiki/Twin_prime Zhang 2013, bound 70 million; reduction to 246
+https://en.wikipedia.org/wiki/Prime_gap Established bound 246; unreviewed claims of 2026
+https://en.wikipedia.org/wiki/
+Dirichlet%27s_theorem_on_arithmetic_progressions
+Infinitely many primes in a coprime class
+https://arxiv.org/html/1311.6681v1 Dueñas and Svaiter: arithmetic gas, ζ(βω)/ζ(2βω)
+https://en.wikipedia.org/wiki/Square-free_integer ζ(s)/ζ(2s) over the squarefree integers; density 6/π²
+https://en.wikipedia.org/wiki/M%C3%B6bius_function 1/ζ(s) as the series of the Möbius function
+https://en.wikipedia.org/wiki/Lepton Definition; six flavours in three generations
+https://en.wikipedia.org/wiki/Fermion The 24 fermions of the Standard Model
+https://en.wikipedia.org/wiki/Supersymmetry Definition; no experimental evidence; null results
+https://en.wikipedia.org/wiki/Dark_matter Definition; unknown nature; about 5 to 1
+https://en.wikipedia.org/wiki/
+Cosmic_microwave_background
+2.72548 K; redshift of recombination about 1100
+https://arxiv.org/abs/1807.06209 Ωch2 and Ωbh2 (earlier note)
+Quotations are given as found on the pages. The computations are described in Section 3.1 and are
+reproduced by scripts/channels_n.py, which writes the data of the companion workbook.
+
+
+What's n? The Exponent in
+2n-Partner Primes
+An assessment of the reading of n as an index of species and of the three-corollary synthesis of 20
+December 2026: channels counted to 220, selection rules, multiplicity and the physical side
+Subject: SUSY Human-AI 2n Prime Corollary 10, “What's n? Cosmic Entities / Beings &
+Integers”, KnowledgeXpress Singapore, 20 December 2026
+Question: what is n, and does the synthesis of Corollaries 8, 9 and 10 hold?
+Basis: exact count of 64 channels to 220; earlier counts to 232; theorems and conjectures on prime
+pairs; particle and cosmology data
+Prepared by: Z.ai, independent review
+Date: 20 December 2026
+
+KnowledgeXpress Singapore 🕯️ 20 Dec 2026
